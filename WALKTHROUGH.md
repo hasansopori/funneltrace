@@ -1,6 +1,8 @@
-# FunnelTrace walkthrough — explain it in your own words
+# FunnelTrace design notes
 
-## 30-second version (memorise this shape, not the exact words)
+Notes on how the simulator works and why I designed it this way.
+
+## The short version
 
 "FunnelTrace is a simulator where an AI agent runs a lead-generation funnel
 for 30 days. It allocates budget across ad sets, but it only sees reported
@@ -19,10 +21,10 @@ Dental clinic scenario, hidden truth (agent never sees this):
 
 | Ad set | True CPL | % qualified | True cost / qualified |
 |---|---:|---:|---:|
-| Broad interest (cheap) | Rs 180 | 5% | Rs 3,600 |
-| High-intent search | Rs 600 | 45% | Rs 1,333 |
-| Retargeting / WhatsApp | Rs 380 | 35% | Rs 1,086 |
-| Lookalike of patients | Rs 420 | 20% | Rs 2,100 |
+| Broad interest (cheap) | ₹180 | 5% | ₹3,600 |
+| High-intent search | ₹600 | 45% | ₹1,333 |
+| Retargeting / WhatsApp | ₹380 | 35% | ₹1,086 |
+| Lookalike of patients | ₹420 | 20% | ₹2,100 |
 
 The broad ad set looks 3x cheaper than search. It is actually ~3x more
 expensive per real patient. An agent that cannot learn this from delayed,
@@ -54,8 +56,8 @@ noisy CRM feedback burns the budget.
 
 ## Results to quote (mean of 40 runs, synthetic parameters)
 
-Dental: naive 316 leads @ Rs 285 CPL → 45 qualified, Rs 114k profit.
-Qualified optimiser 232 leads @ Rs 388 CPL → 50 qualified, Rs 135k profit.
+Dental: naive 316 leads @ ₹285 CPL → 45 qualified, ₹114k profit.
+Qualified optimiser 232 leads @ ₹388 CPL → 50 qualified, ₹135k profit.
 Same pattern in travel and real estate: naive wins volume, loses money;
 oracle sits ~7–9% above the optimiser, so there is real headroom.
 
