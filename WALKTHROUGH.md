@@ -54,14 +54,14 @@ noisy CRM feedback burns the budget.
 - **Oracle** — knows the hidden truth from day 1. Not a contestant; it
   shows how much profit better decisions could capture.
 
-## Results to quote (mean of 40 runs, synthetic parameters)
+## Results (mean of 40 runs, synthetic parameters)
 
 Dental: naive 316 leads @ ₹285 CPL → 45 qualified, ₹114k profit.
 Qualified optimiser 232 leads @ ₹388 CPL → 50 qualified, ₹135k profit.
 Same pattern in travel and real estate: naive wins volume, loses money;
 oracle sits ~7–9% above the optimiser, so there is real headroom.
 
-## Questions an interviewer will ask — and honest answers
+## Questions I expect, and my honest answers
 
 - **"Is this real data?"** No. Synthetic, hand-set parameters. The
   fellowship version calibrates scenario design with expert practitioners
@@ -73,19 +73,8 @@ oracle sits ~7–9% above the optimiser, so there is real headroom.
 - **"Why is this new?"** CMO-Bench tests static marketing judgment,
   AD-Bench tests analytics questions. FunnelTrace is closed-loop: actions
   change the environment, feedback is delayed, scoring is business outcome.
-- **"Did you write the code alone?"** Domain design is mine; code was
-  built with AI coding assistance, which I reviewed and can explain and
-  modify. (Only say this once it is true — review the code first.)
+- **"Did you write the code alone?"** No. The domain design is mine; the
+  code was built with AI coding assistance, and I am learning Python.
 - **"What breaks first at scale?"** Simulator realism. Mitigation: expert
   review of scenarios, sensitivity checks, and grading that rewards
   robust decisions across parameter ranges, not one lucky setting.
-
-## Your homework before the proposal goes out
-
-1. Read `funneltrace.py` top to bottom once. Flag anything you cannot
-   explain.
-2. Change one number (e.g. broad qual_rate 0.05 → 0.15), re-run
-   `python3 funneltrace.py`, and see what happens to the ranking.
-3. Decide which scenario parameters match your real campaign experience
-   and which you would set differently — that judgement is your expertise
-   claim, and it must be yours.
