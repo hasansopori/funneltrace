@@ -1,0 +1,13 @@
+scenario,agent,runs,spend_inr,leads,qualified_leads,cpl_inr,cost_per_qualified_inr,profit_inr,profit_sd_inr
+Dental clinic — implant leads,Naive CPL chaser,40,90000,315.8,45.4,285.3,1985.8,114068.3,4979.3
+Dental clinic — implant leads,Equal split (no optimisation),40,90000,267.0,48.7,337.2,1849.3,129105.2,4693.4
+Dental clinic — implant leads,Qualified-lead optimiser,40,90000,231.9,50.0,388.4,1800.0,135122.5,5272.5
+Dental clinic — implant leads,Oracle (knows hidden truth),40,90000,222.5,52.8,404.6,1704.8,147727.6,6446.3
+Kashmir travel — package enquiries,Naive CPL chaser,40,150000,387.7,63.3,387.1,2369.8,293242.8,8041.6
+Kashmir travel — package enquiries,Equal split (no optimisation),40,150000,325.5,64.6,461.0,2322.6,302307.7,10264.7
+Kashmir travel — package enquiries,Qualified-lead optimiser,40,150000,305.6,65.8,491.1,2281.9,310442.0,12146.7
+Kashmir travel — package enquiries,Oracle (knows hidden truth),40,150000,315.8,69.6,475.2,2156.6,337179.1,12280.8
+Real estate — site-visit leads,Naive CPL chaser,40,240000,440.6,52.2,545.0,4603,699029.9,22541.2
+Real estate — site-visit leads,Equal split (no optimisation),40,240000,346.4,55.4,693.0,4335.8,756910.8,23411.6
+Real estate — site-visit leads,Qualified-lead optimiser,40,240000,308.0,56.3,779.6,4265.9,773250.4,23480.1
+Real estate — site-visit leads,Oracle (knows hidden truth),40,240000,302.6,59.3,793.3,4050.1,827064.9,21749.7
